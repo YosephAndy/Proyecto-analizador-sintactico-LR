@@ -1,0 +1,93 @@
+// ============================================
+// CASOS DE PRUEBA VÁLIDOS
+// Analizador Sintáctico LR
+// ============================================
+
+// Test 1: Declaración simple de variables
+int x;
+float y;
+string nombre;
+
+// Test 2: Declaración con inicialización
+int a = 10;
+float b = 3.14;
+string mensaje = "Hola Mundo";
+
+// Test 3: Expresiones aritméticas
+int resultado;
+resultado = 5 + 3 * 2;
+resultado = (10 - 5) / 2;
+resultado = 100 % 7;
+
+// Test 4: Expresiones relacionales
+int comparacion;
+comparacion = 5 < 10;
+comparacion = 20 >= 15;
+comparacion = 10 == 10;
+comparacion = 5 != 3;
+
+// Test 5: Expresiones lógicas
+int logico;
+logico = 5 < 10 && 20 > 15;
+logico = 10 == 10 || 5 != 5;
+logico = !(5 > 10);
+
+// Test 6: Estructura if simple
+if (x > 0) {
+    print(x);
+}
+
+// Test 7: Estructura if-else
+if (y < 0) {
+    print("Negativo");
+} else {
+    print("Positivo");
+}
+
+// Test 8: Estructura while
+int contador = 0;
+while (contador < 10) {
+    print(contador);
+    contador = contador + 1;
+}
+
+// Test 9: Estructura for
+int i;
+for (i = 0; i < 5; i = i + 1) {
+    print(i);
+}
+
+// Test 10: Función simple
+function suma(int a, int b) {
+    int resultado;
+    resultado = a + b;
+    return resultado;
+}
+
+// Test 11: Función sin parámetros
+function saludar() {
+    print("Hola");
+}
+
+// Test 12: Llamada a función
+int total;
+total = suma(5, 3);
+saludar();
+
+// Test 13: Entrada de datos
+int numero;
+read(numero);
+
+// Test 14: Estructuras anidadas
+if (x > 0) {
+    if (y > 0) {
+        print("Ambos positivos");
+    } else {
+        print("Solo x positivo");
+    }
+}
+
+// Test 15: Expresiones complejas
+int complejo;
+complejo = (5 + 3) * (10 - 2) / 4;
+complejo = 10 + 20 * 30 - 40 / 5;

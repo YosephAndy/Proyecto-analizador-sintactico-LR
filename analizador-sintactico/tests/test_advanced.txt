@@ -1,0 +1,206 @@
+// ============================================
+// CASOS DE PRUEBA AVANZADOS
+// Analizador Sintáctico LR
+// ============================================
+
+// Programa completo: Calculadora de factorial
+
+// Función recursiva para calcular factorial
+function factorial(int n) {
+    int resultado;
+    
+    if (n <= 1) {
+        return 1;
+    } else {
+        resultado = n * factorial(n - 1);
+        return resultado;
+    }
+}
+
+// Función para verificar si un número es primo
+function esPrimo(int num) {
+    int i;
+    int limite;
+    
+    if (num <= 1) {
+        return 0;
+    }
+    
+    limite = num / 2;
+    
+    for (i = 2; i <= limite; i = i + 1) {
+        if (num % i == 0) {
+            return 0;
+        }
+    }
+    
+    return 1;
+}
+
+// Función para calcular la serie de Fibonacci
+function fibonacci(int n) {
+    int a;
+    int b;
+    int temp;
+    int i;
+    
+    a = 0;
+    b = 1;
+    
+    if (n == 0) {
+        return a;
+    }
+    
+    for (i = 2; i <= n; i = i + 1) {
+        temp = a + b;
+        a = b;
+        b = temp;
+    }
+    
+    return b;
+}
+
+// Función principal del programa
+function main() {
+    int numero;
+    int resultado;
+    int opcion;
+    
+    print("=== CALCULADORA MATEMÁTICA ===");
+    print("1. Factorial");
+    print("2. Verificar Primo");
+    print("3. Fibonacci");
+    print("Ingrese opción: ");
+    
+    read(opcion);
+    
+    if (opcion == 1) {
+        print("Ingrese número para factorial: ");
+        read(numero);
+        resultado = factorial(numero);
+        print("Factorial: ");
+        print(resultado);
+    } else {
+        if (opcion == 2) {
+            print("Ingrese número para verificar: ");
+            read(numero);
+            resultado = esPrimo(numero);
+            
+            if (resultado == 1) {
+                print("Es primo");
+            } else {
+                print("No es primo");
+            }
+        } else {
+            if (opcion == 3) {
+                print("Ingrese posición Fibonacci: ");
+                read(numero);
+                resultado = fibonacci(numero);
+                print("Fibonacci: ");
+                print(resultado);
+            } else {
+                print("Opción inválida");
+            }
+        }
+    }
+}
+
+// Programa de ordenamiento de burbuja
+function ordenarBurbuja(int n) {
+    int i;
+    int j;
+    int temp;
+    int arr;
+    
+    for (i = 0; i < n - 1; i = i + 1) {
+        for (j = 0; j < n - i - 1; j = j + 1) {
+            if (arr > arr) {
+                temp = arr;
+                arr = arr;
+                arr = temp;
+            }
+        }
+    }
+}
+
+// Función para calcular máximo común divisor
+function mcd(int a, int b) {
+    int temp;
+    
+    while (b != 0) {
+        temp = b;
+        b = a % b;
+        a = temp;
+    }
+    
+    return a;
+}
+
+// Función para calcular mínimo común múltiplo
+function mcm(int a, int b) {
+    int resultado;
+    int divisor;
+    
+    divisor = mcd(a, b);
+    resultado = (a * b) / divisor;
+    
+    return resultado;
+}
+
+// Función con múltiples parámetros
+function calcularPromedio(int a, int b, int c, int d, int e) {
+    int suma;
+    int promedio;
+    
+    suma = a + b + c + d + e;
+    promedio = suma / 5;
+    
+    return promedio;
+}
+
+// Estructuras de control anidadas complejas
+function procesamientoComplejo(int x, int y, int z) {
+    int resultado;
+    
+    if (x > 0) {
+        if (y > 0) {
+            if (z > 0) {
+                resultado = x + y + z;
+            } else {
+                resultado = x + y - z;
+            }
+        } else {
+            if (z > 0) {
+                resultado = x - y + z;
+            } else {
+                resultado = x - y - z;
+            }
+        }
+    } else {
+        while (x < 0) {
+            x = x + 1;
+            
+            if (x == 0) {
+                resultado = y * z;
+            }
+        }
+    }
+    
+    return resultado;
+}
+
+// Expresiones aritméticas complejas
+int expresionCompleja1;
+int expresionCompleja2;
+int expresionCompleja3;
+
+expresionCompleja1 = ((5 + 3) * (10 - 2)) / ((4 + 1) * 2);
+expresionCompleja2 = 100 - 50 + 25 * 2 / 5 - 10 % 3;
+expresionCompleja3 = (((10 + 5) * 3) - ((20 / 4) + 7)) * 2;
+
+// Expresiones lógicas complejas
+int logicaCompleja1;
+int logicaCompleja2;
+
+logicaCompleja1 = (5 < 10 && 20 > 15) || (30 == 30 && 40 != 50);
+logicaCompleja2 = !(10 < 5) && (20 >= 20 || 30 <= 40) && !(50 == 60);

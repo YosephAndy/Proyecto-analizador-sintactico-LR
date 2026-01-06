@@ -1,0 +1,59 @@
+// ============================================
+// CASOS DE PRUEBA CON ERRORES SINTÁCTICOS
+// Analizador Sintáctico LR
+// ============================================
+
+// Error 1: Falta punto y coma
+int x
+int y;
+
+// Error 2: Falta punto y coma en asignación
+x = 10
+y = 20;
+
+// Error 3: Paréntesis no balanceados
+if (x > 0 {
+    print(x);
+}
+
+// Error 4: Llave no cerrada
+if (x > 0) {
+    print(x);
+
+
+// Error 5: Falta paréntesis de cierre
+print(x;
+
+// Error 6: Operador incompleto
+int z = 5 +;
+
+// Error 7: Expresión malformada
+int resultado = * 5;
+
+// Error 8: Falta tipo en declaración
+variable = 10;
+
+// Error 9: Palabra reservada mal usada
+int if = 5;
+
+// Error 10: Falta cuerpo de función
+function test(int a, int b);
+
+// Error 11: Parámetros mal formados
+function suma(int, int b) {
+    return a + b;
+}
+
+// Error 12: Falta operador
+int calc = 5 5;
+
+// Error 13: Asignación incompleta
+x = ;
+
+// Error 14: Estructura for incompleta
+for (i = 0 i < 10; i = i + 1) {
+    print(i);
+}
+
+// Error 15: Múltiples errores en una línea
+int a = 5 + * / 3;
